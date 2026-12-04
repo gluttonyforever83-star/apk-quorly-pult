@@ -1,1 +1,0 @@
-# apk-quorly-pult
